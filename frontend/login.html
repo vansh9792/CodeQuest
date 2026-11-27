@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | CodeQuest</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <main class="auth-container">
+        <header class="auth-header">
+            <h1>CodeQuest</h1>
+            <p>Continue your coding journey.</p>
+        </header>
+
+        <section class="auth-card">
+            <h2>Welcome Back!</h2>
+            <p>Log in to access your learning dashboard.</p>
+
+            <form id="login-form" method="post">
+                <label for="email">Email address</label>
+
+                <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="you@example.com"
+                    required
+                    autocomplete="email"
+                >
+
+                <label for="password">Password</label>
+
+                <input
+                    id="password"
+                    name="password"
+                    type="password"
+                    placeholder="Enter your password"
+                    required
+                    autocomplete="current-password"
+                >
+
+                <p class="forgot-password-link">
+                    <a href="forgot-password.html">Forgot Password?</a>
+                </p>
+
+                <div
+                    id="form-message"
+                    class="form-message"
+                    role="status"
+                    aria-live="polite"
+                ></div>
+
+                <button
+                    id="login-button"
+                    class="btn btn-primary btn-large full"
+                    type="submit"
+                >
+                    Log in <span aria-hidden="true">→</span>
+                </button>
+            </form>
+
+            <p class="auth-footer">
+                Don't have an account?
+                <a href="signup.html">Sign up</a>
+            </p>
+
+            <p class="back-home">
+                <a href="index.html">← Back to Home</a>
+            </p>
+        </section>
+    </main>
+
+    <!-- Load API helper before login logic -->
+    <script src="js/api.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>
+
